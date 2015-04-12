@@ -1,5 +1,8 @@
 # Landing page
-![Landing Page](http://jeremycarey.net/images/landing_page.jpg)
+![Landing Page](http://jeremycarey.net/images/landing_page2.jpg)
 
 # Sign in / Sign up modal
 ![Sign in / up modal](http://jeremycarey.net/images/sign_in_up_modal.jpg)
+
+# User Profile page
+![Sign in / up modal](http://jeremycarey.net/images/user_profile_page.jpg)
