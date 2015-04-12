@@ -10,5 +10,8 @@
 # User Profile edit page
 ![Sign in / up modal](http://jeremycarey.net/images/user_profile_edit_page.jpg)
 
+# New game page
+![Sign in / up modal](http://jeremycarey.net/images/new_game_page.jpg)
+
 # Rankings page
 ![Sign in / up modal](http://jeremycarey.net/images/rankings_page.jpg)
